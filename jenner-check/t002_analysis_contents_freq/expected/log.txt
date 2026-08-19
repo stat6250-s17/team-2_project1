@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA flights_analytic_file
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote flights_analytic_file (15 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Delay15
+
+
+NOTE: Read 6 rows from flights_analytic_file.
+NOTE: Wrote Delay15 (6 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What is the number of delayed departure flights arrived within 15 minutes of the scheduled arrival time?.
+NOTE: Option TITLE2 changed to Rationale: To identify the number of flight that made an acceptable delay (arrived within 15 min. of the scheduled time).
+NOTE: Option FOOTNOTE1 changed to Based on the above output, the number of delayed flights that arrived within 15 minutes of the scheduled time is 193374 ).
+NOTE: Option FOOTNOTE2 changed to this number is obtained from the number of observation in the dataset Delay15 .
+NOTE: PROC CONTENTS data=Delay15
+
+NOTE: PROC CONTENTS completed: 6 observations, 16 variables
+NOTE: Option TITLE changed to Research Question: Considering delayed departure time, which three airports have the worst performance?.
+NOTE: Option TITLE2 changed to Rationale: To identify the 3 airports that have the highest frequency of delayed flights).
+NOTE: Option FOOTNOTE1 changed to Based on the above output,  CMX , PLN, and SPI have the highest number of delayed departure time .
+NOTE: PROC MEANS
+NOTE: Output dataset temp has 55 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=temp
+
+NOTE: 2 duplicate observations were deleted.
+NOTE: Read 55 rows from temp.
+NOTE: Wrote temp (9 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=temp
+
+NOTE: PROC PRINT completed: 3 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: What is the percentage of the delayed flights were cancelled per carrier?.
+NOTE: Option TITLE2 changed to Rationale: To identify the frequency of cancelled flights per carrier).
+NOTE: Option FOOTNOTE1 changed to The table above shows the frequency and the precentage of cancelled flights based on the total number of cancelled flights.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+

@@ -1,0 +1,63 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT Diverted_Fmt defined (2 ranges).
+NOTE: DATA flights_analytic_file
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote flights_analytic_file (15 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA flights_analytics_weather
+
+
+NOTE: Read 15 rows from flights_analytic_file.
+NOTE: Wrote flights_analytics_weather (13 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset flights_analytic_file_temp_q1 has 6 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=flights_analytic_file_temp_q1
+
+NOTE: 1 duplicate observations were deleted.
+NOTE: Read 6 rows from flights_analytic_file_temp_q1.
+NOTE: Wrote flights_analytic_file_temp_q1 (5 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset flights_analytic_file_temp_q2 has 10 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=flights_analytic_file_temp_q2
+
+NOTE: 3 duplicate observations were deleted.
+NOTE: Read 10 rows from flights_analytic_file_temp_q2.
+NOTE: Wrote flights_analytic_file_temp_q2 (7 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: What is the average flight delay due to weather for each carrier?.
+NOTE: Option TITLE2 changed to Rationale: We want to know which carriers are better and have the lowest delay due to weather based on flight time..
+NOTE: Option TITLE3 changed to Top Ten Carrier Worst Affected by Weather Condition.
+NOTE: Option FOOTNOTE1 changed to Based on the above output, Aloha Airlines Inc. (AQ) has the longest delay on average which is 58.9 minutes..
+NOTE: Option FOOTNOTE2 changed to SkyWest Airlines has the second longest delay time which is 38.83 minutes..
+NOTE: Option FOOTNOTE3 changed to It would be interesting to look at the weather data and delay due to weather to question which airline is better but we do not have the access to those data..
+NOTE: PROC PRINT data=flights_analytic_file_temp_q1
+
+NOTE: PROC PRINT completed: 5 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: What is the average flight delay due to weather for each Origin Airport?.
+NOTE: Option TITLE2 changed to Rationale: We want to know which origin airport are most impacted due to weather delay..
+NOTE: Option TITLE3 changed to Top Ten Airport Worst Affected by Weather Condition.
+NOTE: Option FOOTNOTE1 changed to Based on the above output, Rock Springs Airport, WY: Rock Springs Sweetwater County (RKS) has the longest delay on average which is 86 minutes..
+NOTE: Option FOOTNOTE2 changed to Oxnard/Ventura Airport, CA: Oxnard has the second longest delay time which is 77 minutes..
+NOTE: Option FOOTNOTE3 changed to It would be interesting to look at the location data and their weather data and delay due to weather to question which airport is better but we do not have the access to those data..
+NOTE: PROC PRINT data=flights_analytic_file_temp_q2
+
+NOTE: PROC PRINT completed: 7 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: What is the percentage of the diverted flights per carrier?.
+NOTE: Option TITLE2 changed to Rationale: To identify the frequency and percentage of diverted flights per carrier.
+NOTE: Option FOOTNOTE1 changed to The table above shows the frequency and the percentage of diverted flights for each Carrier based on the total number of diverted flights.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+

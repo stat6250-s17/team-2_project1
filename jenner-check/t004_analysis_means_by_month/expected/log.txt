@@ -1,0 +1,53 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA flights_analytic_file
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote flights_analytic_file (15 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What is the average flight delay time for each carrier?.
+NOTE: Option TITLE2 changed to Rationale: We want to know which carriers are better and have the lowest flight delay time..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, Messa Airline Inc. (YV) has the longest flight delay time on average which is 62 minutes..
+NOTE: Option FOOTNOTE2 changed to Aloha Airlines has the lowest flight delay time which is 21 minutes..
+NOTE: Option FOOTNOTE3 changed to It would be interesting to look at the flight ticket cost to help with the question which airline is better but we do not have the access to those data..
+NOTE: PROC MEANS
+NOTE: Output dataset flights_analytic_file_temp has 5 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=flights_analytic_file_temp
+
+NOTE: Read 5 rows from flights_analytic_file_temp.
+NOTE: Wrote flights_analytic_file_temp (5 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $UniqueCarrier defined (1 ranges).
+NOTE: PROC PRINT data=flights_analytic_file_temp
+
+NOTE: PROC PRINT completed: 4 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: What is the average flight delay time correspoding to the month of the year?.
+NOTE: Option TITLE2 changed to Rational: We want to know which months tend to have higher delay time so we can avoid traveling during those months..
+NOTE: Option FOOTNOTE1 changed to Janaury seems to be the month that has the lowest flight delay time which is about 42 minutes on average..
+NOTE: Option FOOTNOTE2 changed to March has the highest flight delay time which is about 45 minutes on average..
+NOTE: Option FOOTNOTE3 changed to So the best month to travel with the lowest flight delay time is Janaury. It would be interesting to look a bit deeper at the months across all the carriers..
+NOTE: PROC MEANS
+NOTE: Output dataset flights_analytic_file_temp has 16 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=flights_analytic_file_temp
+
+NOTE: Read 16 rows from flights_analytic_file_temp.
+NOTE: Wrote flights_analytic_file_temp (16 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=flights_analytic_file_temp
+
+NOTE: PROC PRINT completed: 11 observations printed, 1 variables
+NOTE: Option TITLE changed to Research Question: Number of flight for each carrier?.
+NOTE: Option TITLE2 changed to Rationale: For investors who want to invest in airline stock, they might want to know which carrier has the most number of flights and which carrier has the lowest number of flights.
+NOTE: Option FOOTNOTE1 changed to Southwest Airlines Co. (WN)  seems to have the highest number of flight with 114664 flights in three months compared to other carriers..
+NOTE: Option FOOTNOTE2 changed to Aloha Airlines Inc. (AQ) seems to have the lowest number of flight with only 750 flights in three months compared to other carriers..
+NOTE: Option FOOTNOTE3 changed to This might not be a good comparison by just looking at the lowest and highest number of flight. We also need to take into the account of how many aircrafs they have and the size of the aircraft and we do not access to those data..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+

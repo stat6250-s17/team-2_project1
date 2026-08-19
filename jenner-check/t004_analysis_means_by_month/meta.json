@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_means_by_month",
+  "source_file": "STAT6250-02_s17-team-02_project1_data_analysis_by_KV.sas",
+  "source_blob_sha": "c213732f2239f72731c406118565ff8d0d35cce0",
+  "source_commit": "6b2a5a70b861c6a0f79b1b9e2f6f81634290190c",
+  "notes": "KV's analysis file: PROC MEANS/PROC SORT/PROC PRINT of ArrDelay by carrier (with a custom $UniqueCarrier format relabeling YV), the same by month, and PROC FREQ of UniqueCarrier ordered by frequency. Original opens with an X \"cd ...\" OS command and includes the data-prep file by relative path; replaced with an inline sample carrying flights_analytic_file's columns. Two mechanical fixes to the repo's own code: the first block's PROC FORMAT/PROC PRINT is missing a statement terminator and a closing RUN in the repo version (added here, same carrier-to-label mapping); and the PROC FORMAT VALUE label is quoted (the repo version's unquoted label is invalid PROC FORMAT syntax in SAS 9.4)."
+}

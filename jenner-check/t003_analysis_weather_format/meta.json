@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_weather_format",
+  "source_file": "STAT6250-02_s17-team-02_project1_data_analysis_by_AK.sas",
+  "source_blob_sha": "c01fd1ba6ff06e8b531d5a5fe5496efeeb92daea",
+  "source_commit": "6b2a5a70b861c6a0f79b1b9e2f6f81634290190c",
+  "notes": "AK's analysis file: PROC PRINT of the WeatherDelay-by-carrier and WeatherDelay-by-origin summary tables, and PROC FREQ of Diverted*UniqueCarrier using the repo's own Diverted_Fmt custom format plus LABEL. Original opens with an X \"cd ...\" OS command and includes the data-prep file by relative path; the prep file's PROC FORMAT and PROC MEANS/PROC SORT chain that build flights_analytic_file_temp_q1/_q2 are reproduced inline against a small sample so every PROC step AK wrote runs unmodified below. The Low-0=/0-1= format labels are quoted here (the repo's own version omits the quotes, which is invalid PROC FORMAT syntax in SAS 9.4)."
+}
