@@ -1,0 +1,54 @@
+                       Research Question: What is the average flight delay time for each carrier?
+              Rationale: We want to know which carriers are better and have the lowest flight delay time.
+
+
+          UniqueCarrier       ArrDelay
+-----------------------  -------------
+Messa Airline Inc. (YV)             30
+WN                                  29
+AA                       15.3333333333
+AQ                                12.5
+
+
+Based on the above output, Messa Airline Inc. (YV) has the longest flight delay time on average which is 62 minutes.
+Aloha Airlines has the lowest flight delay time which is 21 minutes.
+It would be interesting to look at the flight ticket cost to help with the question which airline is better but we do not have the access to those data.
+            Research Question: What is the average flight delay time correspoding to the month of the year?
+  Rational: We want to know which months tend to have higher delay time so we can avoid traveling during those months.
+
+
+Month       ArrDelay
+-----  -------------
+    3             30
+    1             29
+    1  27.1428571429
+    3           22.5
+    1             16
+    2             15
+    3             15
+    2  13.3333333333
+    2           12.5
+    1              .
+    2              .
+
+
+Janaury seems to be the month that has the lowest flight delay time which is about 42 minutes on average.
+March has the highest flight delay time which is about 45 minutes on average.
+So the best month to travel with the lowest flight delay time is Janaury. It would be interesting to look a bit deeper at the months across all the carriers.
+                                 Research Question: Number of flight for each carrier?
+Rationale: For investors who want to invest in airline stock, they might want to know which carrier has the most number of flights and which carrier has the lowest number of flights
+
+                                                   The FREQ Procedure
+
+                                           Cumulative    Cumulative
+UniqueCarrier    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+WN                       7     46.67            7        46.67
+AA                       3     20.00           10        66.67
+YV                       3     20.00           13        86.67
+AQ                       2     13.33           15       100.00
+
+Southwest Airlines Co. (WN)  seems to have the highest number of flight with 114664 flights in three months compared to other carriers.
+Aloha Airlines Inc. (AQ) seems to have the lowest number of flight with only 750 flights in three months compared to other carriers.
+This might not be a good comparison by just looking at the lowest and highest number of flight. We also need to take into the account of how many aircrafs they have and the size of the aircraft and we do not access to those data.
+

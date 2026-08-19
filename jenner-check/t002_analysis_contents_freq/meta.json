@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_contents_freq",
+  "source_file": "STAT6250-02_s17-team-02_project1_data_analysis_by_AA.sas",
+  "source_blob_sha": "2cc49c5ea95879d1dc8abe40abc9d61eac0959be",
+  "source_commit": "6b2a5a70b861c6a0f79b1b9e2f6f81634290190c",
+  "notes": "AA's analysis file: PROC CONTENTS on the Delay15 subset, PROC MEANS/PROC SORT/PROC PRINT of DepDelay by Origin (top 3), and PROC FREQ of Cancelled by UniqueCarrier. Original opens with an X \"cd ...\" OS command and %include's the data-prep file by relative path; both are replaced with an inline sample carrying flights_analytic_file/Delay15's columns so every PROC statement AA wrote runs unmodified below it."
+}

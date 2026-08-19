@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T01:06:00+00:00",
+  "_captured_run_id": "r_07ee516ebcc748f8aa7b3a9b9cf9d14e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Delay15 (6 rows, 16 columns).",
+    "NOTE: PROC CONTENTS data=Delay15",
+    "NOTE: PROC PRINT completed: 3 observations printed, 1 variables",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

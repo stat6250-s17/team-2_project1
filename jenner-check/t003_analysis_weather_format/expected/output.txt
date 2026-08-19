@@ -1,0 +1,59 @@
+                  Research Question: What is the average flight delay due to weather for each carrier?
+  Rationale: We want to know which carriers are better and have the lowest delay due to weather based on flight time.
+                                  Top Ten Carrier Worst Affected by Weather Condition
+
+
+UniqueCarrier  WeatherDelay
+-------------  ------------
+AA                        9
+                      5.875
+WN                     5.75
+AQ                        5
+DL                        .
+
+
+Based on the above output, Aloha Airlines Inc. (AQ) has the longest delay on average which is 58.9 minutes.
+SkyWest Airlines has the second longest delay time which is 38.83 minutes.
+It would be interesting to look at the weather data and delay due to weather to question which airline is better but we do not have the access to those data.
+              Research Question: What is the average flight delay due to weather for each Origin Airport?
+                Rationale: We want to know which origin airport are most impacted due to weather delay.
+                                  Top Ten Airport Worst Affected by Weather Condition
+
+
+Origin  WeatherDelay
+------  ------------
+ORD                9
+OGG                6
+               5.875
+IND             5.75
+PHX                5
+HNL                4
+BOI                .
+
+
+Based on the above output, Rock Springs Airport, WY: Rock Springs Sweetwater County (RKS) has the longest delay on average which is 86 minutes.
+Oxnard/Ventura Airport, CA: Oxnard has the second longest delay time which is 77 minutes.
+It would be interesting to look at the location data and their weather data and delay due to weather to question which airport is better but we do not have the access to those data.
+                     Research Question: What is the percentage of the diverted flights per carrier?
+                  Rationale: To identify the frequency and percentage of diverted flights per carrier
+
+                                                   The FREQ Procedure
+
+Table of Flight Diverted Status by Unique Carrier Code of Airlines
+
+Frequency
+Col Pct
+
+Flight Diverted Status |        AA |        AQ |        DL |        WN |        YV |      Total
+-----------------------+-----------+-----------+-----------+-----------+-----------+-----------
+Not Diverted           |         3 |         2 |         0 |         6 |         1 |         12
+                       |    100.00 |    100.00 |      0.00 |     85.71 |     50.00 |      80.00
+-----------------------+-----------+-----------+-----------+-----------+-----------+-----------
+Diverted               |         0 |         0 |         1 |         1 |         1 |          3
+                       |      0.00 |      0.00 |    100.00 |     14.29 |     50.00 |      20.00
+-----------------------+-----------+-----------+-----------+-----------+-----------+-----------
+Total                  |         3 |         2 |         1 |         7 |         2 |         15
+
+
+The table above shows the frequency and the percentage of diverted flights for each Carrier based on the total number of diverted flights
+

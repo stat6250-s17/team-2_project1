@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-02_s17-team-02_project1_data_preparation.sas",
+  "source_blob_sha": "65aaef8e7661fc5b436fb023b7034845c0cbd062",
+  "source_commit": "6b2a5a70b861c6a0f79b1b9e2f6f81634290190c",
+  "notes": "Builds the shared flights_analytic_file used by all three analysis scripts (dedup check, keep/retain, PROC MEANS/PROC SORT chain for the DepDelay-by-origin and WeatherDelay-by-carrier/origin summaries). Original PROC HTTP download of DelayedFlight.csv (the public 2008 ASA DataExpo airline on-time performance extract) replaced with a small inline sample carrying the same 29 columns. Also fixes a pre-existing syntax error in the repo's own PROC FORMAT step (unquoted VALUE labels, invalid SAS 9.4 syntax) by quoting the labels; the range logic is otherwise unchanged. Added a closing PROC PRINT so the bundle produces a visible listing."
+}
